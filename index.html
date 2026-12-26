@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Zahra ♡</title>
+
+<style>
+
+body {
+
+  margin: 0;
+
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #fff0f5, #f6d5e3);
+
+  font-family: Arial, sans-serif;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  color: #754458;
+
+  padding: 15px;
+
+  box-sizing: border-box;
+
+}
+
+.card {
+
+  background: white;
+
+  padding: 35px 22px;
+
+  border-radius: 28px;
+
+  max-width: 400px;
+
+  width: 100%;
+
+  box-shadow: 0 10px 35px #b76b8540;
+
+}
+
+.flower { font-size: 50px; }
+
+h1 { color: #d4779a; }
+
+p { line-height: 2; }
+
+button {
+
+  background: #d982a2;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px 25px;
+
+  border-radius: 25px;
+
+  font-size: 16px;
+
+  margin: 8px;
+
+}
+
+#message {
+
+  display: none;
+
+  background: #fff0f5;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  line-height: 2.2;
+
+  margin-top: 20px;
+
+}
+
+.heart { color: #df82a2; font-size: 25px; }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="flower">🌷</div>
+
+<h1>For Zahra ♡</h1>
+
+<p>Welcome to your little world.</p>
+
+<p>زهره، عندي إلج مفاجأة صغيرة ❤️</p>
+
+<button onclick="nextMessage()">Open your letter 💌</button>
+
+<div id="message"></div>
+
+<p class="heart">♥ ♥ ♥</p>
+
+<p>Made with love, just for you.</p>
+
+</div>
+
+<script>
+
+const messages = [
+
+"زهره، وجودج بحياتي من الأشياء الحلوة اللي أعتز بيها.",
+
+"إنتِ مو مجرد صديقة، إنتِ مثل الأخت الكبيرة عندي.",
+
+"شكراً لأنج وقفتي وياي بمواقف هواي، وما أنسى طيبة قلبج.",
+
+"أتمنى أشوفج دائماً سعيدة وتتحقق كل أمنياتج.",
+
+"يمكن ما أعبر دائماً، بس مكانج عندي غالي وما يتعوض.",
+
+"أحبج وأتمنالج كل الخير بالدنيا، يا أحلى زهره ❤️"
+
+];
+
+let index = 0;
+
+function nextMessage() {
+
+  const box = document.getElementById("message");
+
+  box.style.display = "block";
+
+  if (index < messages.length) {
+
+    box.innerText = messages[index];
+
+    index++;
+
+  } else {
+
+    box.innerText = "You are special, Zahra. Always remember that ♡";
+
+  }
+
+}
+
+</script>
+
+</body>
+
+</html>
