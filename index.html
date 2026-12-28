@@ -1,113 +1,80 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>For Zahra ❤️</title>
-
+<title>For Zahra ♡</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  padding: 30px 15px;
-  min-height: 100vh;
-  background: linear-gradient(135deg,#fff0f5,#f5cddd);
-  font-family: Arial, sans-serif;
-  text-align: center;
-  color: #80475f;
-}
-
-.container {
-  background: white;
-  border-radius: 55px;
-  padding: 65px 25px;
-  min-height: 85vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.flower {
-  font-size: 85px;
-  margin-bottom: 25px;
-}
-
-h1 {
-  color: #d8759b;
-  font-size: 40px;
-}
-
-p {
-  font-size: 21px;
-  line-height: 1.8;
-}
-
-.arabic {
-  direction: rtl;
-}
-
-button {
-  background: #db80a3;
-  color: white;
-  border: none;
-  border-radius: 45px;
-  padding: 22px 35px;
-  font-size: 21px;
-  margin-top: 25px;
-}
-
-.note {
-  background: #fff0f5;
-  border-radius: 30px;
-  padding: 25px;
-  margin-top: 35px;
-  font-size: 21px;
-  line-height: 1.8;
-}
-
-.hearts {
-  color: #db80a3;
-  font-size: 35px;
-  margin: 45px 0;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#fff0f5,#f7cfe0);color:#7c4058}
+.page{display:none;min-height:100vh;padding:28px 16px;align-items:center;justify-content:center}
+.page.active{display:flex}
+.panel{width:min(100%,780px);background:#fff;border-radius:34px;padding:38px 24px;text-align:center;box-shadow:0 15px 45px #b85d8520}
+.tulip{font-size:76px;margin:8px 0 22px}
+h1{color:#d96f98;font-size:clamp(36px,8vw,58px);margin:10px 0 28px}
+h2{color:#d96f98;font-size:clamp(32px,7vw,48px);margin:4px 0 18px}
+.lead{font-size:clamp(19px,4vw,25px);line-height:1.8;margin:24px 0}
+.arabic{direction:rtl;font-size:clamp(20px,4.5vw,27px);line-height:1.9}
+.note{background:#fff0f5;border-radius:26px;padding:24px;margin:28px 0;font-size:22px;line-height:1.8}
+button{border:0;border-radius:60px;background:#dc7da2;color:white;padding:18px 34px;font-size:22px;cursor:pointer;margin:14px 6px}
+button.secondary{background:#f8e4ed;color:#98516c}
+.hearts{font-size:34px;letter-spacing:8px;color:#dc7da2;margin:42px 0}
+.memories{display:grid;grid-template-columns:1fr;gap:22px;margin:28px auto;max-width:620px}
+.memory{margin:0;background:#fff0f5;border:3px dashed #df85a7;border-radius:24px;padding:12px;overflow:hidden}
+.memory img{display:block;width:100%;height:auto;max-height:900px;object-fit:contain;border-radius:14px}
+.final-letter{background:#fff0f5;border-radius:26px;padding:28px 22px;margin:24px 0;text-align:right;direction:rtl;font-size:clamp(20px,4.5vw,25px);line-height:2}
 </style>
 </head>
-
 <body>
-
-<div class="container">
-
-  <div class="flower">🌷</div>
-
-  <h1>♡ For Zahra</h1>
-
-  <p>Welcome to your little world.</p>
-
-  <p class="arabic">
-    ❤️ زهره، عندي إلج مفاجأة صغيرة
-  </p>
-
-  <button onclick="alert('Your surprise is waiting for you ❤️')">
-    💌 Open your letter
-  </button>
-
-  <div class="note">
-    You are special, Zahra. Always remember ♡
-  </div>
-
-  <div class="hearts">
-    ♥ ♥ ♥
-  </div>
-
-  <p>Made with love, just for you.</p>
-
-</div>
-
+<section class="page active" id="welcome">
+  <main class="panel">
+    <div class="tulip">🌷</div>
+    <h1>♡ For Zahra</h1>
+    <p class="lead">Welcome to your little world.</p>
+    <p class="arabic">زهره، عندي إلج مفاجأة صغيرة ❤️</p>
+    <button onclick="showPage('memories')">💌 Open your letter</button>
+    <div class="note">You are special, Zahra. Always remember that ♡</div>
+    <div class="hearts">♥ ♥ ♥</div>
+    <p class="lead">Made with love, just for you.</p>
+  </main>
+</section>
+<section class="page" id="memories">
+  <main class="panel">
+    <h2>Our Memories</h2>
+    <p class="arabic">هنا جمعت إلج شوية من ذكرياتنا الحلوة ❤️</p>
+    <div class="memories">
+<figure class="memory"><img src="IMG_2531.jpeg" alt="A saved conversation memory 1"></figure>
+<figure class="memory"><img src="IMG_2532.jpeg" alt="A saved conversation memory 2"></figure>
+<figure class="memory"><img src="IMG_2533.jpeg" alt="A saved conversation memory 3"></figure>
+<figure class="memory"><img src="IMG_2535.jpeg" alt="A saved conversation memory 4"></figure>
+<figure class="memory"><img src="IMG_2534.jpeg" alt="A saved conversation memory 5"></figure>
+<figure class="memory"><img src="IMG_2536.jpeg" alt="A saved conversation memory 6"></figure>
+<figure class="memory"><img src="IMG_2537.jpeg" alt="A saved conversation memory 7"></figure>
+    </div>
+    <button class="secondary" onclick="showPage('welcome')">Back</button>
+    <button onclick="showPage('greeting')">Continue ❤️</button>
+  </main>
+</section>
+<section class="page" id="greeting">
+  <main class="panel">
+    <div class="tulip">🌷</div>
+    <h2>Happy New Year, Zahra!</h2>
+    <div class="final-letter">
+      زهره، كل عام وانتي بألف خير، وإن شاء الله تكون هالسنة الجديدة سنة حلوة عليج، مليانة فرح وراحة بال وتحقيق لكلشي تتمنيه.
+      وجودج بحياتي من الأشياء الحلوة، وأتمنى تبقين دائماً بخير وسعادة.
+      كل عام وانتي بألف خير يا أحلى زهرة 🌷❤️
+    </div>
+    <div class="hearts">♥ ♥ ♥</div>
+    <p class="lead">Wishing you a year full of happiness.</p>
+    <button class="secondary" onclick="showPage('memories')">Back to memories</button>
+  </main>
+</section>
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
 </body>
 </html>
