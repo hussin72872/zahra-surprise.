@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>For Zahra ❤️</title>
 
 <style>
@@ -15,38 +16,31 @@ body {
   margin: 0;
   padding: 30px 15px;
   min-height: 100vh;
-  font-family: Arial, sans-serif;
   background: linear-gradient(135deg,#fff0f5,#f5cddd);
-  color: #80475f;
+  font-family: Arial, sans-serif;
   text-align: center;
+  color: #80475f;
 }
 
-.page {
-  display: none;
-  min-height: 90vh;
+.container {
   background: white;
-  border-radius: 35px;
-  padding: 55px 25px;
-  animation: appear .6s ease;
-}
-
-.page.active {
-  display: block;
-}
-
-@keyframes appear {
-  from {opacity: 0; transform: translateY(15px);}
-  to {opacity: 1; transform: translateY(0);}
+  border-radius: 55px;
+  padding: 65px 25px;
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .flower {
-  font-size: 75px;
-  margin-bottom: 35px;
+  font-size: 85px;
+  margin-bottom: 25px;
 }
 
 h1 {
   color: #d8759b;
-  font-size: 38px;
+  font-size: 40px;
 }
 
 p {
@@ -54,187 +48,66 @@ p {
   line-height: 1.8;
 }
 
+.arabic {
+  direction: rtl;
+}
+
 button {
   background: #db80a3;
   color: white;
   border: none;
-  border-radius: 40px;
-  padding: 20px 35px;
-  font-size: 20px;
+  border-radius: 45px;
+  padding: 22px 35px;
+  font-size: 21px;
   margin-top: 25px;
-  cursor: pointer;
-}
-
-button:active {
-  transform: scale(.96);
 }
 
 .note {
   background: #fff0f5;
-  padding: 25px;
   border-radius: 30px;
+  padding: 25px;
   margin-top: 35px;
   font-size: 21px;
   line-height: 1.8;
 }
 
-.memory {
-  background: #fff0f5;
-  border: 2px dashed #db80a3;
-  border-radius: 25px;
-  padding: 35px 15px;
-  margin: 20px 0;
-  font-size: 18px;
-}
-
-.back {
-  background: #b66c88;
-}
-
-.arabic {
-  direction: rtl;
+.hearts {
+  color: #db80a3;
+  font-size: 35px;
+  margin: 45px 0;
 }
 </style>
 </head>
 
 <body>
 
-<!-- PAGE 1: WELCOME -->
+<div class="container">
 
-<section id="page1" class="page active">
+  <div class="flower">🌷</div>
 
-<div class="flower">🌷</div>
+  <h1>♡ For Zahra</h1>
 
-<h1>♡ For Zahra</h1>
+  <p>Welcome to your little world.</p>
 
-<p>Welcome to your little world.</p>
+  <p class="arabic">
+    ❤️ زهره، عندي إلج مفاجأة صغيرة
+  </p>
 
-<p class="arabic">
-❤️ زهره، عندي إلج مفاجأة صغيرة
-</p>
+  <button onclick="alert('Your surprise is waiting for you ❤️')">
+    💌 Open your letter
+  </button>
 
-<button onclick="showPage(2)">
-💌 Open your letter
-</button>
+  <div class="note">
+    You are special, Zahra. Always remember ♡
+  </div>
 
-<div class="note">
-You are special, Zahra. Always remember ♡
+  <div class="hearts">
+    ♥ ♥ ♥
+  </div>
+
+  <p>Made with love, just for you.</p>
+
 </div>
-
-<p style="margin-top:80px;color:#db80a3">
-♥ ♥ ♥
-</p>
-
-<p>Made with love, just for you.</p>
-
-</section>
-
-
-<!-- PAGE 2: MEMORIES -->
-
-<section id="page2" class="page">
-
-<div class="flower">💗</div>
-
-<h1>Our Memories</h1>
-
-<p class="arabic">
-هنا جمعت إلج شوية من ذكرياتنا الحلوة ❤️
-</p>
-
-<div class="memory">
-📸
-
-<br><br>
-
-مكان صورتنا الأولى
-
-<br>
-
-<small>راح نضيف الصور هنا</small>
-</div>
-
-<div class="memory">
-💬
-
-<br><br>
-
-ذكريات من محادثاتنا
-
-<br>
-
-<small>راح نضيف صور المحادثات هنا</small>
-</div>
-
-<div class="memory">
-🌸
-
-<br><br>
-
-And many more memories...
-</div>
-
-<button onclick="showPage(3)">
-Continue ❤️
-</button>
-
-<br>
-
-<button class="back" onclick="showPage(1)">
-Back
-</button>
-
-</section>
-
-
-<!-- PAGE 3: NEW YEAR -->
-
-<section id="page3" class="page">
-
-<div class="flower">🎆</div>
-
-<h1>Happy New Year 2027</h1>
-
-<p class="arabic">
-زهره، كل عام وانتي بألف خير ❤️
-</p>
-
-<div class="note arabic">
-إن شاء الله تكون هالسنة الجديدة سنة حلوة عليج،
-مليانة فرح وراحة بال وتحقيق لكلشي تتمنيه.
-
-وجودج بحياتي من الأشياء الحلوة،
-وأتمنى تبقين دائماً بخير وسعادة.
-
-كل عام وانتي بألف خير يا أحلى زهرة 🌷
-</div>
-
-<h1>❤️</h1>
-
-<p>Made with love, just for you.</p>
-
-<button class="back" onclick="showPage(2)">
-Back to memories
-</button>
-
-</section>
-
-
-<script>
-
-function showPage(number) {
-
-  document.querySelectorAll(".page").forEach(page => {
-    page.classList.remove("active");
-  });
-
-  document.getElementById("page" + number)
-    .classList.add("active");
-
-  window.scrollTo(0, 0);
-}
-
-</script>
 
 </body>
 </html>
