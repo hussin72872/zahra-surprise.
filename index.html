@@ -1,169 +1,240 @@
+
 <!DOCTYPE html>
-
-<html lang="ar" dir="rtl">
-
+<html lang="en">
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>For Zahra ♡</title>
+<title>For Zahra ❤️</title>
 
 <style>
+* {
+  box-sizing: border-box;
+}
 
 body {
-
   margin: 0;
-
+  padding: 30px 15px;
   min-height: 100vh;
-
-  background: linear-gradient(135deg, #fff0f5, #f6d5e3);
-
   font-family: Arial, sans-serif;
-
-  display: flex;
-
-  justify-content: center;
-
-  align-items: center;
-
+  background: linear-gradient(135deg,#fff0f5,#f5cddd);
+  color: #80475f;
   text-align: center;
-
-  color: #754458;
-
-  padding: 15px;
-
-  box-sizing: border-box;
-
 }
 
-.card {
-
+.page {
+  display: none;
+  min-height: 90vh;
   background: white;
-
-  padding: 35px 22px;
-
-  border-radius: 28px;
-
-  max-width: 400px;
-
-  width: 100%;
-
-  box-shadow: 0 10px 35px #b76b8540;
-
+  border-radius: 35px;
+  padding: 55px 25px;
+  animation: appear .6s ease;
 }
 
-.flower { font-size: 50px; }
+.page.active {
+  display: block;
+}
 
-h1 { color: #d4779a; }
+@keyframes appear {
+  from {opacity: 0; transform: translateY(15px);}
+  to {opacity: 1; transform: translateY(0);}
+}
 
-p { line-height: 2; }
+.flower {
+  font-size: 75px;
+  margin-bottom: 35px;
+}
+
+h1 {
+  color: #d8759b;
+  font-size: 38px;
+}
+
+p {
+  font-size: 21px;
+  line-height: 1.8;
+}
 
 button {
-
-  background: #d982a2;
-
+  background: #db80a3;
   color: white;
-
   border: none;
-
-  padding: 14px 25px;
-
-  border-radius: 25px;
-
-  font-size: 16px;
-
-  margin: 8px;
-
+  border-radius: 40px;
+  padding: 20px 35px;
+  font-size: 20px;
+  margin-top: 25px;
+  cursor: pointer;
 }
 
-#message {
+button:active {
+  transform: scale(.96);
+}
 
-  display: none;
-
+.note {
   background: #fff0f5;
-
-  padding: 20px;
-
-  border-radius: 18px;
-
-  line-height: 2.2;
-
-  margin-top: 20px;
-
+  padding: 25px;
+  border-radius: 30px;
+  margin-top: 35px;
+  font-size: 21px;
+  line-height: 1.8;
 }
 
-.heart { color: #df82a2; font-size: 25px; }
+.memory {
+  background: #fff0f5;
+  border: 2px dashed #db80a3;
+  border-radius: 25px;
+  padding: 35px 15px;
+  margin: 20px 0;
+  font-size: 18px;
+}
 
+.back {
+  background: #b66c88;
+}
+
+.arabic {
+  direction: rtl;
+}
 </style>
-
 </head>
 
 <body>
 
-<div class="card">
+<!-- PAGE 1: WELCOME -->
+
+<section id="page1" class="page active">
 
 <div class="flower">🌷</div>
 
-<h1>For Zahra ♡</h1>
+<h1>♡ For Zahra</h1>
 
 <p>Welcome to your little world.</p>
 
-<p>زهره، عندي إلج مفاجأة صغيرة ❤️</p>
+<p class="arabic">
+❤️ زهره، عندي إلج مفاجأة صغيرة
+</p>
 
-<button onclick="nextMessage()">Open your letter 💌</button>
+<button onclick="showPage(2)">
+💌 Open your letter
+</button>
 
-<div id="message"></div>
+<div class="note">
+You are special, Zahra. Always remember ♡
+</div>
 
-<p class="heart">♥ ♥ ♥</p>
+<p style="margin-top:80px;color:#db80a3">
+♥ ♥ ♥
+</p>
 
 <p>Made with love, just for you.</p>
 
+</section>
+
+
+<!-- PAGE 2: MEMORIES -->
+
+<section id="page2" class="page">
+
+<div class="flower">💗</div>
+
+<h1>Our Memories</h1>
+
+<p class="arabic">
+هنا جمعت إلج شوية من ذكرياتنا الحلوة ❤️
+</p>
+
+<div class="memory">
+📸
+
+<br><br>
+
+مكان صورتنا الأولى
+
+<br>
+
+<small>راح نضيف الصور هنا</small>
 </div>
+
+<div class="memory">
+💬
+
+<br><br>
+
+ذكريات من محادثاتنا
+
+<br>
+
+<small>راح نضيف صور المحادثات هنا</small>
+</div>
+
+<div class="memory">
+🌸
+
+<br><br>
+
+And many more memories...
+</div>
+
+<button onclick="showPage(3)">
+Continue ❤️
+</button>
+
+<br>
+
+<button class="back" onclick="showPage(1)">
+Back
+</button>
+
+</section>
+
+
+<!-- PAGE 3: NEW YEAR -->
+
+<section id="page3" class="page">
+
+<div class="flower">🎆</div>
+
+<h1>Happy New Year 2027</h1>
+
+<p class="arabic">
+زهره، كل عام وانتي بألف خير ❤️
+</p>
+
+<div class="note arabic">
+إن شاء الله تكون هالسنة الجديدة سنة حلوة عليج،
+مليانة فرح وراحة بال وتحقيق لكلشي تتمنيه.
+
+وجودج بحياتي من الأشياء الحلوة،
+وأتمنى تبقين دائماً بخير وسعادة.
+
+كل عام وانتي بألف خير يا أحلى زهرة 🌷
+</div>
+
+<h1>❤️</h1>
+
+<p>Made with love, just for you.</p>
+
+<button class="back" onclick="showPage(2)">
+Back to memories
+</button>
+
+</section>
+
 
 <script>
 
-const messages = [
+function showPage(number) {
 
-"زهره، وجودج بحياتي من الأشياء الحلوة اللي أعتز بيها.",
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.remove("active");
+  });
 
-"إنتِ مو مجرد صديقة، إنتِ مثل الأخت الكبيرة عندي.",
+  document.getElementById("page" + number)
+    .classList.add("active");
 
-"شكراً لأنج وقفتي وياي بمواقف هواي، وما أنسى طيبة قلبج.",
-
-"أتمنى أشوفج دائماً سعيدة وتتحقق كل أمنياتج.",
-
-"يمكن ما أعبر دائماً، بس مكانج عندي غالي وما يتعوض.",
-
-"أحبج وأتمنالج كل الخير بالدنيا، يا أحلى زهره ❤️"
-
-];
-
-let index = 0;
-
-function nextMessage() {
-
-  const box = document.getElementById("message");
-
-  box.style.display = "block";
-
-  if (index < messages.length) {
-
-    box.innerText = messages[index];
-
-    index++;
-
-  } else {
-
-    box.innerText = "You are special, Zahra. Always remember that ♡";
-
-  }
-
+  window.scrollTo(0, 0);
 }
 
 </script>
 
 </body>
-
 </html>
